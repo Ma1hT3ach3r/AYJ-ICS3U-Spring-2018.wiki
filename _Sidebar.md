@@ -22,7 +22,7 @@
 * [Emerging Technology](./Emerging-Technology)
 * [Collaborative Research](./Collaborative-Research)
 
-##### Workflow
+## Workflow
 * [Version Control](./Version-Control)
 * [Editors](./Editors)
 * [Languages and Libraries](./Languages-and-Libraries)
