@@ -22,6 +22,11 @@
 * [Emerging Technology](./Emerging-Technology)
 * [Collaborative Research](./Collaborative-Research)
 
+##### Workflow
+* [Version Control](./Version-Control)
+* [Editors](./Editors)
+* [Languages and Libraries](./Languages-and-Libraries)
+
 ## Example Programs (alphabetical order)
 * [Accessing the mouse and keyboard](https://github.com/mrseidel-classes/ICS3U/tree/master/Example%20Programs/accessingMouseAndKeyboard)
 * [Arrays and Lists](https://github.com/mrseidel-classes/ICS3U/tree/master/Example%20Programs/arraysAndLists)
