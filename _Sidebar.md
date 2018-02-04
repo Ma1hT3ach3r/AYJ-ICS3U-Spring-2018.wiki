@@ -1,6 +1,6 @@
 ## Course Information
 * [Course Outline](./Course-Overview)
-* [Overarching Learning Goals](./images/ICS3U.jpg)
+* [Overarching Learning Goals](https://github.com/Ma1hT3ach3r/AYJ-ICS3U-Spring-2018/wiki/Over-Arching-Learning-Goals)
 * [Due Dates and Submission Details](./Due-Dates-and-Submission-Details)
 * [Rules and Regulations of the classroom](./Rules-and-Regulations)
 * [Surveys](./Surveys)
