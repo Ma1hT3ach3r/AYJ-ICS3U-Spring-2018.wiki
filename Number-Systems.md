@@ -1,6 +1,7 @@
 ## Task
 
 Research about the following number systems:
+* Finite Prime Fields (Natural Numbers modulo a prime number, i.e. F_5 has digits 0,1,2,3,4)
 * Binary, Octal, Hexadecimal, and
 * ASCII, and
 * Unicode
