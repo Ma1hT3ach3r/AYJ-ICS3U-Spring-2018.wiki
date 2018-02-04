@@ -1,15 +1,15 @@
 # Course Overview - ICS3U
 
-**School**: John Fraser Secondary School  
+**School**: A Y Jackson Secondary School 
 **Department**: Business/Technology  
 **Course**: Introduction to Computer Science, Grade 11, University Level  
 **Course Fee**: None  
-**Prerequisite**: None (ICS2O is recommended)  
+**Prerequisite**: None  
 **Course Code**: ICS3U  
 **Credit(s)**: 1.0
 
 ## Course Description
-This course introduces students to computer science.  Students will design software independently and as part of a team, using industry-standaard programming tools and applying the software development life-cycle model.  They will also write and use subprograms within their computer programs.  Students will develop creative solutions for various types of problems as their understanding of the computing environment grows.  They will also explore envirionmental and ergonomic issues, emerging research in computer science, and global career trends in computer-related fields.
+This course introduces students to computer science.  Students will design software independently and as part of a team, using industry-standard programming tools and applying the software development life-cycle model.  They will also write and use subprograms within their computer programs.  Students will develop creative solutions for various types of problems as their understanding of the computing environment grows.  They will also explore envirionmental and ergonomic issues, emerging research in computer science, and global career trends in computer-related fields.
 
 ## Overarching Learning Goals
 1. **Computational Analysis and Design:** _Students explore computer systems to allow them to analyze and design effective computer programs._
