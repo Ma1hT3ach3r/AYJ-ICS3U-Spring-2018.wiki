@@ -13,9 +13,9 @@ It is **your** responsibility to hand things in on time, and you will **not** be
 #### Computational Analysis and Design:
 | Assignment | Semester 2 |
 | ---------  | --------------------- |
-| [Computer Hardware](./Computer-Hardware) | February 15, 2018 |
-| [Number Systems](./Number-Systems) | February 22, 2018 |
-| [SDLC and Flowcharting](./SDLC-and-Flowcharting) | March 2, 2018 |
+| [Computer Hardware](./Computer-Hardware) | February 23, 2018 |
+| [Number Systems](./Number-Systems) | February 28, 2018 |
+| [SDLC and Flowcharting](./SDLC-and-Flowcharting) | March 5, 2018 |
 
 #### Programming Concepts
 | Assignment | Semester 2 |
@@ -36,9 +36,9 @@ It is **your** responsibility to hand things in on time, and you will **not** be
 
 | Assignment | Semester 2 |
 | ---------  | --------------------- |
-| [Computer Hardware](./Computer-Hardware) | February 15, 2018 |
-| [Number Systems](./Number-Systems) | February 22, 2018 |
-| [SDLC and Flowcharting](./SDLC-and-Flowcharting) | March 2, 2018 |
+| [Computer Hardware](./Computer-Hardware) | February 23, 2018 |
+| [Number Systems](./Number-Systems) | February 28, 2018 |
+| [SDLC and Flowcharting](./SDLC-and-Flowcharting) | March 5, 2018 |
 | [Post Secondary Opportunities](./Post-Secondary-Opportunities) | March 9, 2018 |
 | [Emerging Technology](./Emerging-Technology) | April 9, 2018 |
 | [Processing - Assignment 1](./Processing-Assignment-1) | April 20, 2018 |
