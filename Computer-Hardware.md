@@ -12,7 +12,7 @@ Choose one of the computer parts below to complete research on.  You are to comp
 4. What is this computer part?
 5. What are the costs for the part (budget version, high end version, etc.)
 
-Once you have completed your research, you are to create either an infographic, or a visually-appealing poster, that provides answers to the questions above.
+Once you have completed your research, you are to create either an infographic, or a visually-appealing **Website**, that provides answers to the questions above.
 
 #### Computer Parts
 
@@ -28,7 +28,7 @@ There will be 2-3 people per part below (depends on class size, teacher will inf
 * **Other**: Motherboard, Random Access Memory, Network Adapters
 
 ### Part 2
-There will be a gallery-walk style set of presentations of your infographic/poster.  A portion of the class will be presenting, while the other portion of the class walks around asking questions and finding out information.  Below are the suggested questions that you should be prepared to ask:
+There will be a gallery-walk style set of presentations of your infographic **website**.  A portion of the class will be presenting, while the other portion of the class walks around asking questions and finding out information.  Below are the suggested questions that you should be prepared to ask:
 
 1. What does this part connect to?
 2. What is the purpose of this part?
@@ -37,7 +37,7 @@ There will be a gallery-walk style set of presentations of your infographic/post
 
 ### Part 3
 
-To assess your knowledge of computer hardware, there will be an individualized task for you to complete to show your understanding
+To assess your knowledge of computer hardware, there will be a task for you to complete to show your understanding.
 
 ## Due Dates and Submission Details
 
