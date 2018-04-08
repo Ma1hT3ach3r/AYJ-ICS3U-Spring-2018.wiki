@@ -22,9 +22,8 @@
 * [Emerging Technology](./Emerging-Technology)
 * [Collaborative Research](./Collaborative-Research)
 
-
 #### Summative
-* [Coding Challenge](./Coding Challenge)
+* [Coding Challenge](./Coding-Challenge)
 
 #### Exam
 * [Exam](./Exam)
