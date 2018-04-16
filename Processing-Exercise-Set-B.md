@@ -17,7 +17,12 @@ _Estimated time to complete: 1-2 classes_
 1. In ```setup()```: Generate 50 float values and store them in an array.
 2. In ```draw()```: Draw lines from the top and bottom of the screen to the points given.  You will draw the lines to the nearest wall (top or bottom).
 
-## Exercise 10 (To be determined)
+## Exercise 10 (String Manipulation)
+_Estimated time to complete: 2-3 classes_
+
+1. Create a news ticker that loops over and over.
+
+## Exercise 11 (Reading from Files)
 _Estimated time to complete: 2-3 classes_
 
 * This will be created at a later time
