@@ -22,15 +22,15 @@ It is **your** responsibility to hand things in on time, and you will **not** be
 | ---------  | --------------------- |
 | [Processing - Assignment 1](./Processing-Assignment-1) | April 20, 2018 |
 | [Processing - Assignment 2](./Processing-Assignment-2) | May 25, 2018 |
-| [Coding - Challenge Summative](./Coding-Challenge-Summative) | June 
+| [Coding - Challenge Summative](./Coding-Challenge-Summative) | June 10, 2018 |
 
 
 #### Digital Scholar
 | Assignment | Semester 2 |
 | ---------  | --------------------- |
-| [Post Secondary Opportunities](./Post-Secondary-Opportunities) | May 4, 2018 |
-| [Emerging Technology](./Emerging-Technology) | April 27, 2018 |
-| [Collaborative Research](./Collaborative-Research) | May 11, 2018 |
+| [Post Secondary Opportunities](./Post-Secondary-Opportunities) | May 27, 2018 |
+| [Emerging Technology](./Emerging-Technology) | May 20, 2018 |
+| [Collaborative Research](./Collaborative-Research) | May 14, 2018 |
 
 
 ## Sorted chronologically
@@ -40,8 +40,8 @@ It is **your** responsibility to hand things in on time, and you will **not** be
 | [Computer Hardware](./Computer-Hardware) | February 23, 2018 |
 | [Number Systems](./Number-Systems) | February 28, 2018 |
 | [SDLC and Flowcharting](./SDLC-and-Flowcharting) | March 5, 2018 |
-| [Post Secondary Opportunities](./Post-Secondary-Opportunities) | March 9, 2018 |
-| [Emerging Technology](./Emerging-Technology) | April 9, 2018 |
 | [Processing - Assignment 1](./Processing-Assignment-1) | April 20, 2018 |
-| [Collaborative Research](./Collaborative-Research) | May 9, 2018 |
+| [Post Secondary Opportunities](./Post-Secondary-Opportunities) | March 9, 2018 |
+| [Emerging Technology](./Emerging-Technology) | May 20, 2018 |
+| [Collaborative Research](./Collaborative-Research) | May 27, 2018 |
 | [Processing - Assignment 2](./Processing-Assignment-2) | May 25, 2018 |
