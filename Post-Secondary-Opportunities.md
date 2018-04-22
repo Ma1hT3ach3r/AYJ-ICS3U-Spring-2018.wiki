@@ -11,7 +11,20 @@ Be prepared to discuss your work and present-to-the-teacher the information that
 ### The "Get-it-Done" Mindset
 1. 5 entries
 2. Past-Present-Future questions to refer to computer science
-3. Each entry can be Vlog with a written summary or a Blog with pictures
+3. Each blog entry **must** have:
+    * 1 paragraph for **each** past, present, and future question
+    * 1 personal reflection paragraph where you talk about what computer science is to you and compare it to what the interviewee's impression of it is.
+
+**or**
+
+   * One vlog with responses to past, present, and future questions. No "I dunno" or trivial responses. Minimum 5 minutes of interview time.
+   * You can either record your own response on a conclusion blog post (same as above) or a 3 minute minimum reflection after the interview. 
+
+### Groups
+
+If this is done individually you only need to publish on 2 of the four days this week.
+If you do this with a partner you need to publish on 3 of the four days this week.
+IF you do this as a group of three you need to publish on every day this week. (4 total)
 
 ## Due Dates and Submission Details
 
