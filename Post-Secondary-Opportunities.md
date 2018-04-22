@@ -22,9 +22,9 @@ Be prepared to discuss your work and present-to-the-teacher the information that
 
 ### Groups
 
-If this is done individually you only need to publish on 2 of the four days this week.
-If you do this with a partner you need to publish on 3 of the four days this week.
-IF you do this as a group of three you need to publish on every day this week. (4 total)
+* If this is done individually you only need to publish on 2 of the four days this week.
+* If you do this with a partner you need to publish on 3 of the four days this week.
+* If you do this as a group of three you need to publish on every day this week. (4 total)
 
 ## Due Dates and Submission Details
 
