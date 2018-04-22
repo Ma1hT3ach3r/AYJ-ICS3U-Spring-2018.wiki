@@ -8,7 +8,7 @@ Once you have researched the topic, complete a report that talks about how _comp
 
 Be prepared to discuss your work and present-to-the-teacher the information that you have found.  Include the teacher you spoke with as a source in your cited sources.
 
-###The "Get-it-Done" Mindset
+### The "Get-it-Done" Mindset
 1. 5 entries
 2. Past-Present-Future questions to refer to computer science
 3. Each entry can be Vlog with a written summary or a Blog with pictures
