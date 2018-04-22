@@ -41,7 +41,7 @@ It is **your** responsibility to hand things in on time, and you will **not** be
 | [Number Systems](./Number-Systems) | February 28, 2018 |
 | [SDLC and Flowcharting](./SDLC-and-Flowcharting) | March 5, 2018 |
 | [Processing - Assignment 1](./Processing-Assignment-1) | April 20, 2018 |
-| [Post Secondary Opportunities](./Post-Secondary-Opportunities) | March 9, 2018 |
-| [Emerging Technology](./Emerging-Technology) | May 20, 2018 |
+| [Post Secondary Opportunities](./Post-Secondary-Opportunities) | April 27, 2018 |
+| [Emerging Technology](./Emerging-Technology) | May 4, 2018 |
 | [Collaborative Research](./Collaborative-Research) | May 27, 2018 |
 | [Processing - Assignment 2](./Processing-Assignment-2) | May 25, 2018 |
