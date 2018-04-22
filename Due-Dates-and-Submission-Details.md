@@ -28,7 +28,7 @@ It is **your** responsibility to hand things in on time, and you will **not** be
 #### Digital Scholar
 | Assignment | Semester 2 |
 | ---------  | --------------------- |
-| [Post Secondary Opportunities](./Post-Secondary-Opportunities) | May 27, 2018 |
+| [Post Secondary Opportunities](./Post-Secondary-Opportunities) | April 27, 2018 |
 | [Emerging Technology](./Emerging-Technology) | May 20, 2018 |
 | [Collaborative Research](./Collaborative-Research) | May 14, 2018 |
 
