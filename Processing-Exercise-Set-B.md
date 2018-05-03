@@ -86,6 +86,8 @@ _Estimated time to complete: 1-3 classes_
 
 Modify _Exercise 11_ to read from a file.  Rather than having a static ```String``` variable at the top of the program, you will need to use ```loadStrings("filename.txt")``` to read from a file instead.  This exercise will test your knowledge of arrays and String manipulation.
 
+[Text Files Found Here](https://github.com/mrseidel-classes/ICS3C/tree/8d8b02a05f5a10fb9f64f8d90c985cf804f025e9/Assignments/07a%20-%20Reading%20Files)
+
 The files you are to use is found at ```OUT\SEIDEL\ICS3U\PROCESSING\EXERCISE_11``` and use them as follows:
 * Use ```othello.txt``` for counting the total number of characters in the file
 * Use ```illiad.txt``` for counting the number of capital letters in the file
