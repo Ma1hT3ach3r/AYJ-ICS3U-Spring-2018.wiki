@@ -9,8 +9,6 @@ Your program **does not** have:
   * Flashing colours in it
   * Similarity to exercises
 
-Your program does 
-  * **_TO BE DETERMINED_**
 Your program will contain:
   * An amalgamation of all of the exercises from [Exercise - Set A](https://github.com/mrseidel-classes/ICS3U/wiki/Processing-Exercise-Set-A) and [Exercise - Set B](https://github.com/mrseidel-classes/ICS3U/wiki/Processing-Exercise-Set-B) into a multi-screen program (i.e. 1 screen per exercise).  Your program will end up having 12 different screens based on the 12 different exercises.
   * A login/password type system with multiple "users".  
