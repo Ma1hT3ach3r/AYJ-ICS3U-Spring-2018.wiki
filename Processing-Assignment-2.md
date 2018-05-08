@@ -1,8 +1,6 @@
 ## Task(s)
 You are to complete this task on your own, (i.e. no group submissions, no plagiarizing from each other (or internet), etc.)  
 
-* Using your knowledge of custom functions and arrays _create a program that satisfies the task criteria, learning goals and success criteria below_. 
-* Create a _**design and flowchart**_ for your program **before** starting on the code.  This must be shown to the teacher prior to coding.
 * Using your knowledge of custom functions, arrays, String manipulation, and file input _create a program that satisfies the task criteria, learning goals and success criteria below_. 
 * Create a _**design (aka screenshots) and flowchart**_ for your program **before** starting on the code.  This must be shown to the teacher **prior to coding**.
 
