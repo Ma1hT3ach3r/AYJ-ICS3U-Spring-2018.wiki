@@ -1,6 +1,8 @@
 There will be teams of 3 to complete coding challenges.
 I strongly recommend that you follow the example of Dan Shiffman(Coding Train) and work towards emulating one of his Coding Challenges.
 
+[Rubric and Deliverable(s) for project](https://github.com/Ma1hT3ach3r/AYJ-ICS3U-Spring-2018/blob/master/CC%20rubric%20ICS3U.pdf)
+
 YouTube: Coding Train
 
 More information will be released as we get closer to that date.
